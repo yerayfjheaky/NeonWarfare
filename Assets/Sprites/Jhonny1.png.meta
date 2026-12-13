@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 06dcf9d0a2fb54340962ac11c54f04fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7948565437166199488
+    second: Jhonny1_0
+  - first:
+      213: 1276252916904971898
+    second: Jhonny1_1
+  - first:
+      213: 6017960539988920587
+    second: Jhonny1_2
+  - first:
+      213: 4075819884609428454
+    second: Jhonny1_3
+  - first:
+      213: 5677282752558768887
+    second: Jhonny1_4
+  - first:
+      213: 2538751738307328995
+    second: Jhonny1_5
+  - first:
+      213: 5200761341605015775
+    second: Jhonny1_6
+  - first:
+      213: 2896326122307681142
+    second: Jhonny1_7
+  - first:
+      213: 3855649080287914930
+    second: Jhonny1_8
+  - first:
+      213: -7840790068346628238
+    second: Jhonny1_9
+  - first:
+      213: 3258354406584418895
+    second: Jhonny1_10
+  - first:
+      213: -3650369475493491660
+    second: Jhonny1_11
+  - first:
+      213: 9206155471721620705
+    second: Jhonny1_12
+  - first:
+      213: 4734307584149897492
+    second: Jhonny1_13
+  - first:
+      213: 1390359050700579386
+    second: Jhonny1_14
+  - first:
+      213: -3189215236460961833
+    second: Jhonny1_15
+  - first:
+      213: -1449923920424495797
+    second: Jhonny1_16
+  - first:
+      213: -3724958658967487644
+    second: Jhonny1_17
+  - first:
+      213: 7113293571624542947
+    second: Jhonny1_18
+  - first:
+      213: -1753624279630940124
+    second: Jhonny1_19
+  - first:
+      213: -5581084490451945582
+    second: Jhonny1_20
+  - first:
+      213: 969423470121885731
+    second: Jhonny1_21
+  - first:
+      213: -1542835525969468584
+    second: Jhonny1_22
+  - first:
+      213: 1261859104360010144
+    second: Jhonny1_23
+  - first:
+      213: -9174234267199380927
+    second: Jhonny1_24
+  - first:
+      213: -3833271551871359624
+    second: Jhonny1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jhonny1_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1232
+        width: 206
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c22d3cd62afe4e60800000000000000
+      internalID: 7948565437166199488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_1
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1230
+        width: 207
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e4dab144926b110800000000000000
+      internalID: 1276252916904971898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_2
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1224
+        width: 205
+        height: 308
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b098b520a37148350800000000000000
+      internalID: 6017960539988920587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_3
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1207
+        width: 190
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb5e962798309830800000000000000
+      internalID: 4075819884609428454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_4
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1211
+        width: 214
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2a7bb7592c9ce40800000000000000
+      internalID: 5677282752558768887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_5
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 937
+        width: 224
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebb6be41457b3320800000000000000
+      internalID: 2538751738307328995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 905
+        width: 204
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd073f7a2e0dc2840800000000000000
+      internalID: 5200761341605015775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_7
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 936
+        width: 214
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b75d94341d13820800000000000000
+      internalID: 2896326122307681142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_8
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 932
+        width: 220
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb6f111964028530800000000000000
+      internalID: 3855649080287914930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 657
+        width: 206
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277d9c1a9faef2390800000000000000
+      internalID: -7840790068346628238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 651
+        width: 214
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f420bccb110083d20800000000000000
+      internalID: 3258354406584418895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_11
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 668
+        width: 236
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c08427d48475dc0800000000000000
+      internalID: -3650369475493491660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_12
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 729
+        width: 312
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e46cfe00a5d2cf70800000000000000
+      internalID: 9206155471721620705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_13
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 325
+        width: 142
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41141b21aa3a3b140800000000000000
+      internalID: 4734307584149897492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_14
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 312
+        width: 134
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32e14fa03c8b4310800000000000000
+      internalID: 1390359050700579386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_15
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 465
+        width: 271
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df1b7eb3a1adb3d0800000000000000
+      internalID: -3189215236460961833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_16
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 598
+        width: 311
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4591cb50e5d0ebe0800000000000000
+      internalID: -1449923920424495797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_17
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 350
+        width: 193
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b3a39d5d94e4cc0800000000000000
+      internalID: -3724958658967487644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_18
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 320
+        width: 333
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e220c7c0de77b260800000000000000
+      internalID: 7113293571624542947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_19
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 19
+        width: 132
+        height: 278
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428f81f3200e9a7e0800000000000000
+      internalID: -1753624279630940124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_20
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 31
+        width: 127
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2977b2dc9310c82b0800000000000000
+      internalID: -5581084490451945582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_21
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 49
+        width: 170
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320aa858285147d00800000000000000
+      internalID: 969423470121885731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_22
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 191
+        width: 302
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853acbf634fb69ae0800000000000000
+      internalID: -1542835525969468584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_23
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 181
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a198f77b26038110800000000000000
+      internalID: 1261859104360010144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_24
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 113
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1426d598a829ea080800000000000000
+      internalID: -9174234267199380927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jhonny1_25
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 77
+        width: 297
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875e81745db7dcac0800000000000000
+      internalID: -3833271551871359624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aca2ca0b69bc8b24c951eeb352fa7b46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jhonny1_0: 7948565437166199488
+      Jhonny1_1: 1276252916904971898
+      Jhonny1_10: 3258354406584418895
+      Jhonny1_11: -3650369475493491660
+      Jhonny1_12: 9206155471721620705
+      Jhonny1_13: 4734307584149897492
+      Jhonny1_14: 1390359050700579386
+      Jhonny1_15: -3189215236460961833
+      Jhonny1_16: -1449923920424495797
+      Jhonny1_17: -3724958658967487644
+      Jhonny1_18: 7113293571624542947
+      Jhonny1_19: -1753624279630940124
+      Jhonny1_2: 6017960539988920587
+      Jhonny1_20: -5581084490451945582
+      Jhonny1_21: 969423470121885731
+      Jhonny1_22: -1542835525969468584
+      Jhonny1_23: 1261859104360010144
+      Jhonny1_24: -9174234267199380927
+      Jhonny1_25: -3833271551871359624
+      Jhonny1_3: 4075819884609428454
+      Jhonny1_4: 5677282752558768887
+      Jhonny1_5: 2538751738307328995
+      Jhonny1_6: 5200761341605015775
+      Jhonny1_7: 2896326122307681142
+      Jhonny1_8: 3855649080287914930
+      Jhonny1_9: -7840790068346628238
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

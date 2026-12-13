@@ -1,0 +1,868 @@
+fileFormatVersion: 2
+guid: af84b5681284f9f48925b4e4e8d7ae54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1212619440603116494
+    second: enemigos-removebg-preview_0
+  - first:
+      213: -2609978487386724956
+    second: enemigos-removebg-preview_1
+  - first:
+      213: 6274721181569878045
+    second: enemigos-removebg-preview_2
+  - first:
+      213: -3813738515313988749
+    second: enemigos-removebg-preview_3
+  - first:
+      213: 9074102139213799197
+    second: enemigos-removebg-preview_4
+  - first:
+      213: -7565228188181978175
+    second: enemigos-removebg-preview_5
+  - first:
+      213: 7630741500309502074
+    second: enemigos-removebg-preview_6
+  - first:
+      213: 7862711750015114052
+    second: enemigos-removebg-preview_7
+  - first:
+      213: -434418178884614390
+    second: enemigos-removebg-preview_8
+  - first:
+      213: -2591521272397106247
+    second: enemigos-removebg-preview_9
+  - first:
+      213: -5977370972138686876
+    second: enemigos-removebg-preview_10
+  - first:
+      213: -153987924269548198
+    second: enemigos-removebg-preview_11
+  - first:
+      213: -1992944429083648176
+    second: enemigos-removebg-preview_12
+  - first:
+      213: -1182872176108252261
+    second: enemigos-removebg-preview_13
+  - first:
+      213: -7654364801260196961
+    second: enemigos-removebg-preview_14
+  - first:
+      213: -4819317536905481707
+    second: enemigos-removebg-preview_15
+  - first:
+      213: 8809668485729626523
+    second: enemigos-removebg-preview_16
+  - first:
+      213: -1254455649030998617
+    second: enemigos-removebg-preview_17
+  - first:
+      213: 758378866517737538
+    second: enemigos-removebg-preview_18
+  - first:
+      213: 590285649751393844
+    second: enemigos-removebg-preview_19
+  - first:
+      213: -71635517449268310
+    second: enemigos-removebg-preview_20
+  - first:
+      213: -7145169149239359607
+    second: enemigos-removebg-preview_21
+  - first:
+      213: 3293407824110209054
+    second: enemigos-removebg-preview_22
+  - first:
+      213: -7144593563397417935
+    second: enemigos-removebg-preview_23
+  - first:
+      213: -4063470995934763761
+    second: enemigos-removebg-preview_24
+  - first:
+      213: 7028052550669770470
+    second: enemigos-removebg-preview_25
+  - first:
+      213: 9061109979983925484
+    second: enemigos-removebg-preview_26
+  - first:
+      213: -8091774092312782375
+    second: enemigos-removebg-preview_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 504
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3b1ecd4f614d010800000000000000
+      internalID: 1212619440603116494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 503
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a527ebd46e77cbd0800000000000000
+      internalID: -2609978487386724956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 503
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1887147ba9441750800000000000000
+      internalID: 6274721181569878045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 505
+        width: 65
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37beb70c601e21bc0800000000000000
+      internalID: -3813738515313988749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 415
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f5377a1dfaded70800000000000000
+      internalID: 9074102139213799197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 415
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c324ae8b09e20790800000000000000
+      internalID: -7565228188181978175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 415
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7877c217f6d5e960800000000000000
+      internalID: 7630741500309502074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 414
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bd0fe9da6fd1d60800000000000000
+      internalID: 7862711750015114052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 415
+        width: 76
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a074c9bc7f2a8f9f0800000000000000
+      internalID: -434418178884614390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 337
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3f6ea1221190cd0800000000000000
+      internalID: -2591521272397106247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 336
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46631f235cc1c0da0800000000000000
+      internalID: -5977370972138686876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 337
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5db63a7cccecddf0800000000000000
+      internalID: -153987924269548198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 336
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f106fc993a754e0800000000000000
+      internalID: -1992944429083648176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 336
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93df50e508959fe0800000000000000
+      internalID: -1182872176108252261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 246
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9be1af84cb36c590800000000000000
+      internalID: -7654364801260196961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 245
+        width: 84
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51230f8eb385e1db0800000000000000
+      internalID: -4819317536905481707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 246
+        width: 76
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b992ed8efca324a70800000000000000
+      internalID: 8809668485729626523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 246
+        width: 99
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5760dcb37479ee0800000000000000
+      internalID: -1254455649030998617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 161
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24004ff9f8d468a00800000000000000
+      internalID: 758378866517737538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 160
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4364175cbad113800800000000000000
+      internalID: 590285649751393844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 160
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3922d50ef710ff0800000000000000
+      internalID: -71635517449268310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 156
+        width: 155
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9870287f38247dc90800000000000000
+      internalID: -7145169149239359607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 95
+        width: 64
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18c49087f884bd20800000000000000
+      internalID: 3293407824110209054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 94
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134972df10e49dc90800000000000000
+      internalID: -7144593563397417935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05a43c88a6ab97c0800000000000000
+      internalID: -4063470995934763761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 2
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee13710f88a88160800000000000000
+      internalID: 7028052550669770470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 42
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce050bbd4878fbd70800000000000000
+      internalID: 9061109979983925484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 34
+        width: 205
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9dcf8c55e34bf80800000000000000
+      internalID: -8091774092312782375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemigos-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 501
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3c6cf036d765c0488e0d24307c84a89
+      internalID: -1204127192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fdd88812ff654ea4e891a3e660b93cfd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemigos-removebg-preview_0: 1212619440603116494
+      enemigos-removebg-preview_1: -2609978487386724956
+      enemigos-removebg-preview_10: -5977370972138686876
+      enemigos-removebg-preview_11: -153987924269548198
+      enemigos-removebg-preview_12: -1992944429083648176
+      enemigos-removebg-preview_13: -1182872176108252261
+      enemigos-removebg-preview_14: -7654364801260196961
+      enemigos-removebg-preview_15: -4819317536905481707
+      enemigos-removebg-preview_16: 8809668485729626523
+      enemigos-removebg-preview_17: -1254455649030998617
+      enemigos-removebg-preview_18: 758378866517737538
+      enemigos-removebg-preview_19: 590285649751393844
+      enemigos-removebg-preview_2: 6274721181569878045
+      enemigos-removebg-preview_20: -71635517449268310
+      enemigos-removebg-preview_21: -7145169149239359607
+      enemigos-removebg-preview_22: 3293407824110209054
+      enemigos-removebg-preview_23: -7144593563397417935
+      enemigos-removebg-preview_24: -4063470995934763761
+      enemigos-removebg-preview_25: 7028052550669770470
+      enemigos-removebg-preview_26: 9061109979983925484
+      enemigos-removebg-preview_27: -8091774092312782375
+      enemigos-removebg-preview_28: -1204127192
+      enemigos-removebg-preview_3: -3813738515313988749
+      enemigos-removebg-preview_4: 9074102139213799197
+      enemigos-removebg-preview_5: -7565228188181978175
+      enemigos-removebg-preview_6: 7630741500309502074
+      enemigos-removebg-preview_7: 7862711750015114052
+      enemigos-removebg-preview_8: -434418178884614390
+      enemigos-removebg-preview_9: -2591521272397106247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
