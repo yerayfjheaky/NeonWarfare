@@ -2,6 +2,10 @@
 
 A 2D action-platformer developed individually by **Yeray Fernandez** as an academic project during a specialization in video game programming.
 
+## Gameplay demo
+
+![Neon Warfare gameplay](media/Gameplay.gif)
+
 ## Gameplay systems
 
 - Player movement, jumping, crouching and drop-through platforms.
@@ -40,4 +44,4 @@ Gameplay and management scripts are located in `Assets/Scripts/`. The project in
 
 Gameplay programming and project development: Yeray Fernandez. Third-party assets retain their respective rights; no blanket asset license is granted by this repository. Asset redistribution permission has been confirmed by the developer; individual asset attribution details are not documented in the supplied project.
 
-Portfolio preparation included static source review. Compilation and gameplay verification in Unity remain pending.
+The project was opened and tested in Unity 6 (6000.0.67f1); the developer confirmed that it runs correctly.
