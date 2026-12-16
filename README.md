@@ -4,7 +4,7 @@ A 2D action-platformer developed individually by **Yeray Fernandez** as an acade
 
 ## Gameplay demo
 
-![Neon Warfare gameplay](media/gameplay.gif)
+![Neon Warfare gameplay](media/Gameplay.gif)
 
 ## Gameplay systems
 
