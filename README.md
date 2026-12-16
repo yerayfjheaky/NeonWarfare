@@ -6,6 +6,16 @@ A 2D action-platformer developed individually by **Yeray Fernandez** as an acade
 
 ![Neon Warfare gameplay](media/Gameplay.gif)
 
+## Screenshots
+
+### Main menu
+
+![Neon Warfare main menu](screenshots/main-menu.PNG)
+
+| Gameplay | Combat |
+| --- | --- |
+| ![Gameplay and level environment](screenshots/gameplay.PNG) | ![Combat against enemies](screenshots/combat.PNG) |
+
 ## Gameplay systems
 
 - Player movement, jumping, crouching and drop-through platforms.
